@@ -7,22 +7,22 @@ A simple MNIST classifier built with only NumPy, no torch.
 
 ## Project Structure
 
-```bash
+```
 .
-├── README.md
-├── docs
-├── pyproject.toml
-├── scripts
+├── docs/
+├── scripts/
 │   └── train_mnist.py
-├── src
-│   └── tinynn
+├── src/
+│   └── tinynn/
 │       ├── __init__.py
 │       ├── layers.py               # Linear, ReLU, Sigmoid, Dropout
 │       ├── losses.py               # Softmax + Cross-Entropy, MSE
 │       ├── model.py                # Sequential Container
 │       ├── optimisers.py           # SGD, Adam
 │       └── utils.py                # Data Loading
-├── tests
+├── tests/
+├── README.md
+├── pyproject.toml
 └── uv.lock
 ```
 

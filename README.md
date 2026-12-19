@@ -1,2 +1,30 @@
-# nn-no-torch
-Simple neural network with no torch
+# Neural Network with no torch
+
+## Description
+
+A simple MNIST classifier built with only NumPy, no torch.
+
+
+## Project Structure
+
+```bash
+.
+├── README.md
+├── docs
+├── pyproject.toml
+├── scripts
+│   └── train_mnist.py
+├── src
+│   └── tinynn
+│       ├── __init__.py
+│       ├── layers.py               # Linear, ReLU, Sigmoid, Dropout
+│       ├── losses.py               # Softmax + Cross-Entropy, MSE
+│       ├── model.py                # Sequential Container
+│       ├── optimisers.py           # SGD, Adam
+│       └── utils.py                # Data Loading
+├── tests
+└── uv.lock
+```
+
+## Setup
+

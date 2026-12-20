@@ -1,5 +1,6 @@
 import numpy as np
 
+
 class Layer:
     def forward(self, x):
         raise NotImplementedError

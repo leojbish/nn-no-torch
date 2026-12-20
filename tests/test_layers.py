@@ -1,5 +1,7 @@
 import numpy as np
+
 from tinynn import Linear, ReLU, Sigmoid
+
 
 def test_relu_forward():
     out = ReLU().forward(np.array([-1.0, 0.0, 0.0, 2.0]))

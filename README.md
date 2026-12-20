@@ -1,8 +1,8 @@
-# Neural Network with no torch
+# Neural Network with no PyTorch
 
 ## Description
 
-A simple MNIST classifier built with only NumPy, no torch.
+A simple MNIST classifier built with only NumPy, no PyTorch.
 
 
 ## Project Structure

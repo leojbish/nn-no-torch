@@ -21,10 +21,12 @@ A simple MNIST classifier built with only NumPy, no PyTorch.
 │       ├── optimisers.py           # SGD, Adam
 │       └── utils.py                # Data Loading
 ├── tests/
+│   ├── test_layers.py
+│   ├── test_losses.py
+│   └── test_model.py
 ├── README.md
 ├── pyproject.toml
 └── uv.lock
 ```
 
 ## Setup
-

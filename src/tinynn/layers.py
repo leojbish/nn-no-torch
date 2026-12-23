@@ -2,7 +2,6 @@ import numpy as np
 from numpy.typing import NDArray
 
 Array = NDArray[np.float64]
-Labels = NDArray[np.int64]
 
 class Layer:
     def forward(self, x: Array):

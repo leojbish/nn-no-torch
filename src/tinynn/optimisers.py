@@ -4,7 +4,7 @@ from numpy.typing import NDArray
 Array = NDArray[np.float64]
 
 class Optimiser:
-    def __init__(self, params: Array, lr: int):
+    def __init__(self, params: list[Array], lr: int):
         self.params = params
         self.lr = lr
 

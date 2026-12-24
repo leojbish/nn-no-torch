@@ -1,10 +1,12 @@
 import numpy as np
 from numpy.typing import NDArray
 
+from .layers import Layer
+
 Array = NDArray[np.float64]
 
 class Sequential:
-    def __init__(self, layers):
+    def __init__(self, layers: list[Layer]):
         self.layers = layers
 
     def forward(self, x: Array) -> Array:

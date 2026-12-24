@@ -30,3 +30,14 @@ A simple MNIST classifier built with only NumPy, no PyTorch.
 ```
 
 ## Setup
+
+1. Clone repo and [install uv](https://docs.astral.sh/uv/getting-started/installation/) - if not already installed
+2. Create `.venv` and install dependencies with:
+    ```bash 
+    uv sync
+    ```
+    
+3. Train on MNIST (downloads on the first run):
+    ```bash
+    uv python train_mnist.py
+    ```

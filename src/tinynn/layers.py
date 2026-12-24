@@ -70,3 +70,18 @@ class Sigmoid(Layer):
         return grad * self.out * (1 - self.out)
 
 
+class Dropout(Layer):
+    def __init__(self, p: float = 0.5):
+        self.p = p
+        self.training = True
+
+    def forward(self, x: Array) -> Array:
+        if not self.training:
+            return x
+        self.mask = (np.random.randn(*x.shape) >= self.p) / (1 - self.p)
+        return x * self.mask
+
+    def backward(self, grad: Array) -> Array:
+        if not self.training:
+            return grad
+        return grad * self.mask

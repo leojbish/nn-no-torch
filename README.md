@@ -11,6 +11,7 @@ A simple MNIST classifier built with only NumPy, no PyTorch.
 .
 ├── docs/
 ├── scripts/
+│   ├── __init__.py
 │   └── train_mnist.py
 ├── src/
 │   └── tinynn/
@@ -21,9 +22,11 @@ A simple MNIST classifier built with only NumPy, no PyTorch.
 │       ├── optimisers.py           # SGD, Adam
 │       └── utils.py                # Data Loading
 ├── tests/
+│   ├── __init__.py
 │   ├── test_layers.py
 │   ├── test_losses.py
-│   └── test_model.py
+│   ├── test_model.py
+│   └── test_optimisers.py
 ├── README.md
 ├── pyproject.toml
 └── uv.lock

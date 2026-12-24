@@ -1,4 +1,5 @@
 data/
+weights/
 
 # Python
 __pycache__/

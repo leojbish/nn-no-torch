@@ -38,6 +38,8 @@ def main() -> None:
         test_acc = accuracy(model.forward(x_test), y_test)
         print(f"Epoch: {epoch + 1}\nLoss: {np.mean(losses):.4f}\nTest Accuracy: {test_acc:.4f}\n")
 
+    model.save("weights/weights.npz")
+
 
 if __name__ == "__main__":
     main()

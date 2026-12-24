@@ -32,3 +32,6 @@ class Sequential:
     def eval(self):
         for layer in self.layers:
             layer.training = False
+
+    def save(self, path: str) -> None:
+        np.savez(path, *self.params())

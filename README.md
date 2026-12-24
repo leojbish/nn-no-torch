@@ -36,8 +36,8 @@ A simple MNIST classifier built with only NumPy, no PyTorch.
     ```bash 
     uv sync
     ```
-    
+
 3. Train on MNIST (downloads on the first run):
     ```bash
-    uv python train_mnist.py
+    uv run python scripts/train_mnist.py
     ```

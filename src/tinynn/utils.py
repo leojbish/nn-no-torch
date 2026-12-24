@@ -10,7 +10,7 @@ Array = NDArray[np.float64]
 Labels = NDArray[np.int64]
 
 MIRROR = "https://ossci-datasets.s3.amazonaws.com/mnist/"
-DATA_DIR = Path("data")
+DATA_DIR = Path(__file__).resolve().parents[2] / "data"
 
 def get_dataset(name: str, offset: int) -> NDArray[np.uint8]:
     path = DATA_DIR / name

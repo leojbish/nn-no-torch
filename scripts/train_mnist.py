@@ -22,7 +22,7 @@ def main() -> None:
     ])
 
     loss_fn = SoftmaxCrossEntropy()
-    opt = SGD(model.params, lr=0.1)
+    opt = SGD(model.params(), lr=0.1)
 
     for epoch in range(10):
         model.train()
@@ -36,7 +36,7 @@ def main() -> None:
 
         model.eval()
         test_acc = accuracy(model.forward(x_test), y_test)
-        print(f"Epoch: {epoch + 1}\nLoss: {np.mean(losses):.4f}\nTest Accuracy: {test_acc:.4f}")
+        print(f"Epoch: {epoch + 1}\nLoss: {np.mean(losses):.4f}\nTest Accuracy: {test_acc:.4f}\n")
 
 
 if __name__ == "__main__":
